@@ -1,4 +1,4 @@
-# Welcome to the Wayfinding wiki!
+# Welcome to the LibAR wiki!
 The app uses AR to display paths to books in a library whilst also serving some other purposes. We got the inspiration for this app from this [YouTube video](https://youtu.be/jSfdG_45iqA) which was implemented in Mandal public library and Oslo Science Library.
 
 ## Functionalities
